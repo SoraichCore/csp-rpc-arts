@@ -1,4 +1,5 @@
 [
   { "id": "christmas-edition", "artist": "soraa.aruto", "url": "https://cdn.jsdelivr.net/gh/SoraichCore/csp-rpc-arts@main/arts/christmas-edition.webp" },
-  { "id": "handrawn", "artist": "soraa.aruto", "url": "https://cdn.jsdelivr.net/gh/SoraichCore/csp-rpc-arts@main/arts/handrawn.webp" }
+  { "id": "handrawn", "artist": "soraa.aruto", "url": "https://cdn.jsdelivr.net/gh/SoraichCore/csp-rpc-arts@main/arts/handrawn.webp" },
+  { "id": "handrawn-dark", "artist": "soraa.aruto", "url": "https://cdn.jsdelivr.net/gh/SoraichCore/csp-rpc-arts@main/arts/handrawn-dark.webp" }
 ]
